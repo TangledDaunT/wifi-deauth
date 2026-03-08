@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+._*
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Reference codebase — clone separately (see README)
+ESP32Marauder/
+
+# Arduino build artifacts
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Compiled output
+*.o
+*.d
